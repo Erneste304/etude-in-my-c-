@@ -1,53 +1,117 @@
-﻿using System;
+﻿// using System;
+//
+// namespace Program
+// {
+//     class Programs
+//     {
+//         static void Main(string[] args)
+//         {
+//             // int age = 25;
+//             // string name = "John";
+//             // Console.WriteLine("wellcome to the totaurial point");
+//             // // Console.WriteLine("my name is:" + name);
+//             // // Console.WriteLine("my age is:" + age);
+//             // Console.WriteLine($"my name is {name}");
+//             // Console.WriteLine($"my age is {age}");
+//             // double price = 233.333333;
+//             // bool isAvailable = true;
+//             // Console.WriteLine($"price of my product  {price}");
+//             // Console.WriteLine($"isAvailable is {isAvailable}");
+//             
+//             
+//             // int age;
+//             // Console.WriteLine("enter value of age:");
+//             // age = Convert.ToInt32(Console.ReadLine());
+//             //
+//             // if (age >= 18)
+//             // {
+//             //     Console.WriteLine("the people are allowed to vote");
+//             // }
+//             // else
+//             //     {
+//             //     Console.WriteLine("the people are not allowed to vote");
+//             //     }
+//             
+//             /*by using for loop*/
+//             // int i = 1;
+//             // for (i = 1; i <= 10; i++)
+//             // {
+//             //     Console.WriteLine(i);
+//             // }
+//             
+//             
+            
 
-namespace Program
+
+
+/* method and function */
+
+
+// using System;
+// namespace Practical2
+// {
+//     class Program
+//     {
+//         static void Greek(string name)
+//         {
+//             Console.WriteLine("Greek my name: " + name);
+//         }
+//         static void Main(string[] args)
+//         {
+//             Greek("Greek");
+//             Greek("Kagabo fred");
+//
+//         }
+//     }
+// }
+
+
+
+// using System;
+// namespace Practical1
+// {
+//     public class Car
+//     {
+//         public string Model { get; set; }
+//
+//         public void Accelerate()
+//         {
+//             Console.WriteLine("Accelerate:" + this.Model);
+//         }
+//     }
+//     class Program
+//     {
+//         static void Main(string[] args)
+//         {
+//             Car obj = new Car();
+//             obj.Model = "Benz";
+//             obj.Accelerate();
+//         }
+//     }
+// }
+
+
+using System;
+
+namespace Examples
 {
-    class Programs
+    class Example
+    {
+        private int number ;          /*when we use the number declared as private we put number directly
+        like private int number= 344;*/
+
+        public void Show()
+        {
+            Console.WriteLine($"it will display the number {number}");
+        }
+    }
+    class Program
     {
         static void Main(string[] args)
         {
-            // int age = 25;
-            // string name = "John";
-            // Console.WriteLine("wellcome to the totaurial point");
-            // // Console.WriteLine("my name is:" + name);
-            // // Console.WriteLine("my age is:" + age);
-            // Console.WriteLine($"my name is {name}");
-            // Console.WriteLine($"my age is {age}");
-            // double price = 233.333333;
-            // bool isAvailable = true;
-            // Console.WriteLine($"price of my product  {price}");
-            // Console.WriteLine($"isAvailable is {isAvailable}");
-            
-            
-            // int age;
-            // Console.WriteLine("enter value of age:");
-            // age = Convert.ToInt32(Console.ReadLine());
-            //
-            // if (age >= 18)
-            // {
-            //     Console.WriteLine("the people are allowed to vote");
-            // }
-            // else
-            //     {
-            //     Console.WriteLine("the people are not allowed to vote");
-            //     }
-            
-            /*by using for loop*/
-            // int i = 1;
-            // for (i = 1; i <= 10; i++)
-            // {
-            //     Console.WriteLine(i);
-            // }
-            
-            
-            /* method and function */
-            
-            string name ; 
-            static void Greek(string name)
-            {
-                Console.WriteLine(name);
-            }
-            
+            Example obj = new Example();
+            //obj.number = 455;/*if it is will declared as public number */
+            obj.Show();
         }
     }
 }
