@@ -175,3 +175,26 @@
 //         }
 //     }
 // }
+
+
+/* let conyinue to another examples*/
+using System;
+namespace Program{
+ class add{
+  public string name;
+  public int age;
+  public void birth()
+  {
+   Console.WriteLine("the name is:" + name);
+   Console.WriteLine("the age is:" + age);
+  }
+ }
+ class bb{
+  static void Main(string[]args){
+   add obj = new add();
+   obj.name = "Bob";
+   obj.age = 23;
+   obj.birth();
+  }
+ }
+}
