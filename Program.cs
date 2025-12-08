@@ -117,38 +117,61 @@
 // }
 
 
-/* here we have an examples in the Generic and
- how it can be used to the List<T>
-   like the value of T it is value want to store in the list like integer, string , character and 
-   then he store the name of class declared in line 136 such Program and he declared or call it in line the final line */
 
-using System;
-using System.Collections.Generic;
+//
+// /* here we have an examples in the Generic and
+//  how it can be used to the List<T>
+//    like the value of T it is value want to store in the list like integer, string , character and 
+//    then he store the name of class declared in line 138 such Program and he declared or call it in line the final line */
+//
+// using System;
+// using System.Collections.Generic;
+//
+// public class GenericList<T>
+// {
+//     public void Add(T item)
+//     {
+//         
+//     }
+// }
+//
+// public class Program
+// {
+//     
+// }
+//
+// public class Program2
+// {
+//     static void Main(string[] args)
+//     {
+//         List<int> list1 = new();
+//         list1.Add(3);
+//
+//         List<string> list2 = new();
+//         list2.Add("abc");
+//
+//         List<Program> list3 = new();
+//         list3.Add(new Program());
+//     }
+// }
 
-public class GenericList<T>
-{
-    public void Add(T item)
-    {
-        
-    }
-}
 
-public class Program
-{
-    
-}
 
-public class Program2
-{
-    static void Main(string[] args)
-    {
-        List<int> list1 = new();
-        list1.Add(3);
-
-        List<string> list2 = new();
-        list2.Add("abc");
-
-        List<Program> list3 = new();
-        list3.Add(new Program());
-    }
-}
+/* here we start content about the content in tataurial
+ let go to start */
+ 
+// using System;
+// namespace Program{
+//     class add{
+//         private int number =100;
+//         public void aa(){
+//             Console.WriteLine("hello this is number:" +number);
+//         }
+//     }
+//     class bb{
+//         static void Main(string[]args){
+//             add obj = new add();
+//             obj.aa();
+//         }
+//     }
+// }
