@@ -91,27 +91,64 @@
 // }
 
 
+// using System;
+//
+// namespace Examples
+// {
+//     class Example
+//     {
+//         private int number ;          /*when we use the number declared as private we put number directly
+//         like private int number= 344;*/
+//
+//         public void Show()
+//         {
+//             Console.WriteLine($"it will display the number {number}");
+//         }
+//     }
+//     class Program
+//     {
+//         static void Main(string[] args)
+//         {
+//             Example obj = new Example();
+//             //obj.number = 455;/*if it is will declared as public number */
+//             obj.Show();
+//         }
+//     }
+// }
+
+
+/* here we have an examples in the Generic and
+ how it can be used to the List<T>
+   like the value of T it is value want to store in the list like integer, string , character and 
+   then he store the name of class declared in line 136 such Program and he declared or call it in line the final line */
+
 using System;
+using System.Collections.Generic;
 
-namespace Examples
+public class GenericList<T>
 {
-    class Example
+    public void Add(T item)
     {
-        private int number ;          /*when we use the number declared as private we put number directly
-        like private int number= 344;*/
-
-        public void Show()
-        {
-            Console.WriteLine($"it will display the number {number}");
-        }
+        
     }
-    class Program
+}
+
+public class Program
+{
+    
+}
+
+public class Program2
+{
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
-            Example obj = new Example();
-            //obj.number = 455;/*if it is will declared as public number */
-            obj.Show();
-        }
+        List<int> list1 = new();
+        list1.Add(3);
+
+        List<string> list2 = new();
+        list2.Add("abc");
+
+        List<Program> list3 = new();
+        list3.Add(new Program());
     }
 }
